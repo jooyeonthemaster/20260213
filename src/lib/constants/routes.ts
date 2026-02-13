@@ -1,0 +1,57 @@
+export const ROUTES = {
+  HOME: '/',
+  ABOUT: '/about',
+  PRICING: '/pricing',
+  BLOG: '/blog',
+  EXPERTS: '/experts',
+  HELP: '/help',
+  CONTACT: '/contact',
+
+  AUTH: {
+    LOGIN: '/login',
+    REGISTER: '/register',
+    FORGOT_PASSWORD: '/forgot-password',
+    RESET_PASSWORD: '/reset-password',
+    VERIFY_EMAIL: '/verify-email',
+    ONBOARDING: '/onboarding',
+  },
+
+  CREATOR: {
+    DASHBOARD: '/creator/dashboard',
+    PROJECTS: '/creator/projects',
+    PROJECT_NEW: '/creator/projects/new',
+    PROJECT_DETAIL: (id: string) => `/creator/projects/${id}`,
+    EXPERTS: '/creator/experts',
+    EXPERT_DETAIL: (id: string) => `/creator/experts/${id}`,
+    AI_TOOLS: '/creator/ai-tools',
+    AI_COMPLIANCE: '/creator/ai-tools/compliance',
+    AI_INGREDIENTS: '/creator/ai-tools/ingredients',
+    AI_TRANSLATION: '/creator/ai-tools/translation',
+    MESSAGES: '/creator/messages',
+    BILLING: '/creator/billing',
+    SETTINGS: '/creator/settings',
+  },
+
+  EXPERT: {
+    DASHBOARD: '/expert/dashboard',
+    PROFILE: '/expert/profile',
+    PROJECTS: '/expert/projects',
+    PROPOSALS: '/expert/proposals',
+    EARNINGS: '/expert/earnings',
+    REVIEWS: '/expert/reviews',
+    AVAILABILITY: '/expert/availability',
+    MESSAGES: '/expert/messages',
+    SETTINGS: '/expert/settings',
+  },
+
+  ADMIN: {
+    DASHBOARD: '/admin/dashboard',
+    USERS: '/admin/users',
+    EXPERTS: '/admin/experts',
+    PROJECTS: '/admin/projects',
+    PAYMENTS: '/admin/payments',
+    ANALYTICS: '/admin/analytics',
+    CONTENT: '/admin/content',
+    SETTINGS: '/admin/settings',
+  },
+} as const;
