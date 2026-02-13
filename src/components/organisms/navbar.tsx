@@ -10,9 +10,10 @@ import { ROUTES } from '@/lib/constants/routes';
 
 const navLinks = [
   { label: '전문가 찾기', href: ROUTES.EXPERTS },
-  { label: 'AI 도구', href: '/ai-tools' },
-  { label: '요금제', href: ROUTES.PRICING },
-  { label: '고객센터', href: ROUTES.HELP },
+  { label: '프로젝트', href: ROUTES.PROJECTS },
+  { label: '글로벌 인허가', href: ROUTES.REGULATORY },
+  { label: 'AI 도구', href: ROUTES.AI_TOOLS },
+  { label: '매거진', href: ROUTES.MAGAZINE },
 ];
 
 export function Navbar() {

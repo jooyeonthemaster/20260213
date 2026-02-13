@@ -4,6 +4,10 @@ export const ROUTES = {
   PRICING: '/pricing',
   BLOG: '/blog',
   EXPERTS: '/experts',
+  PROJECTS: '/projects',
+  REGULATORY: '/regulatory',
+  MAGAZINE: '/magazine',
+  AI_TOOLS: '/ai-tools',
   HELP: '/help',
   CONTACT: '/contact',
 
